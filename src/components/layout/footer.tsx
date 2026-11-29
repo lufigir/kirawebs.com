@@ -42,10 +42,10 @@ export function Footer() {
           <div className="text-center text-sm text-muted-foreground">
             Develop by{" "}
             <a
-              href="https://felipego.com"
+              href="https://lufigir.com"
               className="font-semibold text-muted-foreground/90 hover:underline"
             >
-              felipego.com
+              lufigir.com
             </a>
           </div>
         </div>
